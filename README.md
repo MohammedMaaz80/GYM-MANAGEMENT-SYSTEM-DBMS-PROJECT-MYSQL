@@ -1,0 +1,2 @@
+# GYM-MANAGEMENT-SYSTEM-DBMS-PROJECT-MYSQL
+Its an a DBMS project using mysql 
